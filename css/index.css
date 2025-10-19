@@ -1,0 +1,15 @@
+.title{
+  color: red;
+  text-align: center;
+  font-family: sans-serif
+}
+.text{
+  font-family: "Inter", sans-serif;
+  color: dodgerblue;
+  text-align: center;
+}
+.bb{
+  font-family: "Anton", sans-serif;
+  color: aqua;
+  text-align: center;
+}
